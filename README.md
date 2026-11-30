@@ -15,6 +15,8 @@ https://my.feishu.cn/wiki/RZJ0wlbCyiktlMkQWEpcYP2WnDb
   4. 增加线条隐藏功能
   5. 增加快捷画布锁定
 
+<img width="1928" height="1048" alt="image" src="https://github.com/user-attachments/assets/eda14041-60fd-49a9-8ea8-6a46ca714297" />
+
 # Innovate_Painter无限创意画布V1.7.75正式更新
   1. 简化UI界面内容
   2. 增加Cliya智能体智能助手
