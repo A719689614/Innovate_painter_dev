@@ -14,7 +14,7 @@ https://my.feishu.cn/wiki/RZJ0wlbCyiktlMkQWEpcYP2WnDb
   3. 修复涂鸦画板图传BUG
   4. 增加线条隐藏功能
   5. 增加快捷画布锁定
-  6. 
+
 # Innovate_Painter无限创意画布V1.7.75正式更新
   1. 简化UI界面内容
   2. 增加Cliya智能体智能助手
