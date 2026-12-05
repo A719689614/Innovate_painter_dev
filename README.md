@@ -8,6 +8,15 @@
   7. https://github.com/A719689614/ComfyUI-By-AC_FUN_DE
 # 无限画布飞书云文档
 https://my.feishu.cn/wiki/RZJ0wlbCyiktlMkQWEpcYP2WnDb
+
+# Innovate_Painter无限创意画布V1.7.79 更新
+  1. 修复画布已知BUG
+  2. 修复重绘画板云端BUG
+  3. 增加图像编辑功能中的画笔功能
+  4. Agent自审核机制Beta版本测试
+  5. 优化部分已知性能问题
+  6. 增加100组提示词库，前往inspiration扩展包下载扩展，1-7卷下载好解压到安装目录的inspiration目录！
+
 # Innovate_Painter无限创意画布V1.7.78Beta更新
   1. 修复系统UV环境兼容BUG
   2. 增加智能体自我审核机制，循环机制
