@@ -9,6 +9,11 @@
 # 无限画布飞书云文档
 https://my.feishu.cn/wiki/RZJ0wlbCyiktlMkQWEpcYP2WnDb
 
+# Innovate_Painter无限创意画布V1.7.81 更新
+  1. 修复Agent已知BUG
+  2. 修复Agent聊天动画bug
+  3. 提升Agent后台稳定性
+
 # Innovate_Painter无限创意画布V1.7.80 更新
   1. 修复画布已知BUG
   2. 增加输入框快捷键提示
