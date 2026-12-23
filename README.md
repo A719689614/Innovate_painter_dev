@@ -11,6 +11,10 @@ https://my.feishu.cn/wiki/RZJ0wlbCyiktlMkQWEpcYP2WnDb
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/185501c2-f1c7-4187-bdb4-ca5e7452ae7c" />
 
+# Innovate_Painter无限创意画布V1.8.82 更新
+  1. 修复系统已知bug
+  2. 增加远程服务器类型选项
+
 # Innovate_Painter无限创意画布V1.7.81 更新
   1. 修复Agent已知BUG
   2. 修复Agent聊天动画bug
